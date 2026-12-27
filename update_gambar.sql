@@ -1,0 +1,11 @@
+USE naisha_bakery;
+UPDATE produk SET gambar_url='img/bolu-ring.jpg' WHERE nama_produk='Bolu Ring 20';
+UPDATE produk SET gambar_url='img/roti-coklat.jpg' WHERE nama_produk='Roti Pisang Coklat';
+UPDATE produk SET gambar_url='img/bolu-kotak.jpg' WHERE nama_produk='Bolu Kotak Ukuran 20';
+UPDATE produk SET gambar_url='img/ring-isi6.jpg' WHERE nama_produk='Roti Sobek Ring 20 (Isi 6)';
+UPDATE produk SET gambar_url='img/roti-kasur.jpg' WHERE nama_produk='Roti Kasur Ukuran 20 (Isi 12)';
+UPDATE produk SET gambar_url='img/ring-isi7.jpg' WHERE nama_produk='Roti Sobek Ring 20 (Isi 7)';
+UPDATE produk SET gambar_url='img/bolu-ring15.jpg' WHERE nama_produk='Bolu Ring 15';
+UPDATE produk SET gambar_url='img/bolu-ban.jpg' WHERE nama_produk='Bolu Ban Lamaran (Ukuran 24)';
+UPDATE produk SET gambar_url='img/bolu-ban.jpg' WHERE nama_produk='Bolu Ban Lamaran (Ukuran 28)';
+UPDATE produk SET gambar_url='img/sobek-isi6.jpg' WHERE nama_produk='Roti Sobek Isi 6';
